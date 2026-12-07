@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -54,16 +54,13 @@
 <section class="scene" id="hero" data-img="ow-hero.jpg" data-pan="0.21,0.7" data-fy="0.25">
   <div class="stage">
     <div class="world">
-      <img src="ow-hero.jpg" alt="Pratik leaning on a black muscle car on a sunset beach boulevard">
-      <div class="board" data-quad="99,48 489,110 489,260 99,237" data-w="640" data-h="300">
-        <div class="poster-hero">
-          <div class="sun"></div>
-          <div class="logo big"><span class="l1">PRATIK</span><span class="l2">SABALE<i>.DEV</i></span></div>
-          <div class="strap">BUILT DIFFERENT · CODE WITH HEART</div>
-        </div>
-      </div>
+      <video class="bgv" src="ow-hero.mp4" poster="ow-hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Pratik leaning on a black muscle car on a sunset beach boulevard"></video>
     </div>
     <div class="shade"></div>
+    <div class="title-card">
+      <div class="logo big"><span class="l1">PRATIK</span><span class="l2">SABALE<i>.DEV</i></span></div>
+      <div class="strap">BUILT DIFFERENT · CODE WITH HEART</div>
+    </div>
     <div class="caption">
       <span class="tag">MISSION 01 · THE ARRIVAL</span>
       <h1>I build AI apps,<br>websites &amp; reels.</h1>
@@ -82,9 +79,10 @@
 <section class="scene" id="projects" data-pan="0.18,0.55" data-fy="0.2">
   <div class="stage">
     <div class="world">
-      <img src="ow-projects.jpg" alt="Pratik at a night marina next to a giant glowing billboard">
-      <div class="board glow" data-quad="120,28 453,113 453,299 117,257" data-w="640" data-h="330">
-        <div class="poster-proj">
+      <video class="bgv" src="ow-projects.mp4" poster="ow-projects.jpg" autoplay muted loop playsinline preload="auto" aria-label="Pratik at a night marina next to a giant glowing billboard"></video>
+    </div>
+    <div class="shade"></div>
+    <div class="screen"><div class="poster-proj">
           <div class="np">NOW SHOWING <b id="pnum">01/04</b></div>
           <div class="slides" id="slides">
             <div class="slide on">
@@ -107,10 +105,7 @@
               <h3>AI REEL ENGINE</h3><p>Python pipeline: voice, captions, edits, auto-posting</p>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-    <div class="shade"></div>
+        </div></div>
     <div class="caption" id="pcap">
       <span class="tag">MISSION 02 · THE HEIST</span>
       <h2 id="ptitle">Shambhala Tech</h2>
@@ -124,18 +119,14 @@
 <section class="scene" id="skills" data-pan="0.12,0.88" data-fy="0.3">
   <div class="stage">
     <div class="world">
-      <img src="ow-skills.jpg" alt="Pratik walking down a neon-lit city street at night">
-      <span class="neon v pink"   style="left:9.6%;top:1%;width:4.3%;height:24%">PYTHON</span>
-      <span class="neon v cyan"   style="left:24.4%;top:3.5%;width:2.8%;height:26%">REACT</span>
-      <span class="neon h pink"   style="left:5%;top:28.5%;width:12.5%;height:10%;transform:rotate(5deg)">AI AGENTS</span>
-      <span class="neon h cyan"   style="left:21%;top:31.5%;width:8.8%;height:10%;transform:rotate(4deg)">ANDROID</span>
-      <span class="neon v pink"   style="left:62.4%;top:2%;width:1.7%;height:15%">JS</span>
-      <span class="neon v pink"   style="left:65%;top:26%;width:2%;height:17%">NODE</span>
-      <span class="neon v cyan"   style="left:69.2%;top:7%;width:3.2%;height:30%">KOTLIN</span>
-      <span class="neon v orange" style="left:75.6%;top:6%;width:3.4%;height:27%">BLENDER</span>
-      <span class="neon h purple" style="left:81.2%;top:32%;width:7.4%;height:8.5%;transform:rotate(-5deg)">CLAUDE</span>
+      <video class="bgv" src="ow-skills.mp4" poster="ow-skills.jpg" autoplay muted loop playsinline preload="auto" aria-label="Pratik walking down a neon-lit city street at night"></video>
     </div>
     <div class="shade"></div>
+    <div class="neon-wall">
+      <span class="neon pink">PYTHON</span><span class="neon cyan">KOTLIN</span><span class="neon orange">REACT</span>
+      <span class="neon purple">AI AGENTS</span><span class="neon pink">ANDROID</span><span class="neon cyan">NODE</span>
+      <span class="neon orange">BLENDER</span><span class="neon purple">CLAUDE</span><span class="neon pink">JS</span>
+    </div>
     <div class="caption">
       <span class="tag">MISSION 03 · NEON DISTRICT</span>
       <h2>Skills unlocked</h2>
@@ -151,7 +142,7 @@
 <section class="scene" id="contact" data-pan="0.3,0.62" data-fy="0.1">
   <div class="stage">
     <div class="world">
-      <img src="ow-contact.jpg" alt="Pratik sitting on his car above a neon city skyline at night">
+      <video class="bgv" src="ow-contact.mp4" poster="ow-contact.jpg" autoplay muted loop playsinline preload="auto" aria-label="Pratik sitting on his car above a neon city skyline at night"></video>
     </div>
     <div class="shade"></div>
     <div class="sky-title">
@@ -175,6 +166,6 @@
 
 <footer>© 2026 Pratik Sabale · Shambhala Tech · Original artwork made with Google Flow · Built with Claude</footer>
 
-<script src="main.js?v=1"></script>
+<script src="main.js?v=2"></script>
 </body>
 </html>
