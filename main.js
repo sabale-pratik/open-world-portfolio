@@ -14,7 +14,8 @@
   const loader = $('#loader'), bar = $('#bar'), tip = $('#tip'), start = $('#start');
   document.body.classList.add('locked');
   let pct = 0, ti = 0;
-  const imgs = $$('.world img');
+  // preload the poster frames of the Flow videos (videos stream in after)
+  const imgs = $$('.world video').map(v => { const i = new Image(); i.src = v.poster; return i; });
   let loaded = 0;
   imgs.forEach(i => (i.complete ? loaded++ : i.addEventListener('load', () => loaded++, { once: true })));
   const tipTimer = setInterval(() => { ti = (ti + 1) % tips.length; tip.textContent = tips[ti]; }, 1600);
@@ -79,11 +80,20 @@
   }
   setProject(0);
 
+  /* ---------- floating projects screen: fit to width ---------- */
+  const screen = $('.screen');
+  function fitScreen() {
+    if (!screen) return;
+    const s = Math.min(1, (innerWidth - 28) / 640, (innerHeight * 0.36) / 330);
+    screen.style.transform = `translateX(-50%) perspective(900px) rotateY(-8deg) scale(${s})`;
+  }
+  fitScreen(); addEventListener('resize', fitScreen);
+
   /* ---------- camera ---------- */
   const scenes = $$('.scene').map(sec => ({
     sec, world: $('.world', sec), caption: $('.caption', sec),
     pan: sec.dataset.pan.split(',').map(Number), fy: +(sec.dataset.fy || 0.5),
-    neons: $$('.neon', sec)
+    neons: $$('.neon', sec), video: $('video', sec), title: $('.title-card', sec)
   }));
   const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
   const labels = ['SUNSET BLVD', 'MARINA', 'NEON DISTRICT', 'SKYLINE HWY'];
@@ -99,7 +109,10 @@
       const span = r.height - vh;
       const p = Math.min(1, Math.max(0, -r.top / span));
       if (r.top <= vh * .5) active = idx;
-      if (r.bottom < 0 || r.top > vh) return;
+      const on = !(r.bottom < 0 || r.top > vh);
+      if (s.video) { if (on && s.video.paused) s.video.play().catch(() => {}); else if (!on && !s.video.paused) s.video.pause(); }
+      if (!on) return;
+      if (s.title) s.title.style.opacity = Math.max(0, 1 - Math.max(0, p - 0.25) * 4);
       const t = ease(p);
       const zoom = 1 + 0.08 * t;
       const s0 = Math.max(vw / IW, vh / IH) * zoom;
