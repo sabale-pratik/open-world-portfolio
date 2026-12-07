@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pratik Sabale — Open World Portfolio</title>
+<meta name="description" content="Pratik Sabale: AI and Android builder, founder of Shambhala Tech. An open-world portfolio.">
+<meta property="og:title" content="PRATIK · SABALE.DEV — Open World Portfolio">
+<meta property="og:image" content="ow-hero.jpg">
+<meta name="theme-color" content="#120a1f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loader">
+  <div class="ld-bg"></div>
+  <div class="ld-logo logo">
+    <span class="l1">PRATIK</span>
+    <span class="l2">SABALE<i>.DEV</i></span>
+  </div>
+  <div class="ld-bottom">
+    <p class="ld-tip" id="tip">TIP: Scroll to drive through the city.</p>
+    <div class="ld-bar"><b id="bar"></b></div>
+    <button id="start">PRESS START ▸</button>
+  </div>
+</div>
+
+<!-- HUD -->
+<header class="hud">
+  <a href="#hero" class="hud-logo logo"><span class="l1">PRATIK</span><span class="l2">SABALE<i>.DEV</i></span></a>
+  <div class="hud-right">
+    <div class="hud-clock" id="clock">00:00</div>
+    <div class="hud-xp">XP <span id="xp">000000</span></div>
+    <div class="hud-stars" id="stars"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</header>
+<nav class="map" aria-label="Map">
+  <svg viewBox="0 0 100 100"><path d="M18 78 C30 60 22 40 40 34 S70 40 78 20" /></svg>
+  <a href="#hero"     class="wp" style="left:18%;top:78%" title="Home"></a>
+  <a href="#projects" class="wp" style="left:38%;top:36%" title="Projects"></a>
+  <a href="#skills"   class="wp" style="left:62%;top:34%" title="Skills"></a>
+  <a href="#contact"  class="wp" style="left:78%;top:20%" title="Contact"></a>
+  <span class="blip" id="blip"></span>
+  <span class="map-label" id="maplabel">SUNSET BLVD</span>
+</nav>
+
+<main>
+
+<!-- 01 HERO -->
+<section class="scene" id="hero" data-img="ow-hero.jpg" data-pan="0.21,0.7" data-fy="0.25">
+  <div class="stage">
+    <div class="world">
+      <img src="ow-hero.jpg" alt="Pratik leaning on a black muscle car on a sunset beach boulevard">
+      <div class="board" data-quad="99,48 489,110 489,260 99,237" data-w="640" data-h="300">
+        <div class="poster-hero">
+          <div class="sun"></div>
+          <div class="logo big"><span class="l1">PRATIK</span><span class="l2">SABALE<i>.DEV</i></span></div>
+          <div class="strap">BUILT DIFFERENT · CODE WITH HEART</div>
+        </div>
+      </div>
+    </div>
+    <div class="shade"></div>
+    <div class="caption">
+      <span class="tag">MISSION 01 · THE ARRIVAL</span>
+      <h1>I build AI apps,<br>websites &amp; reels.</h1>
+      <p>Founder of <b>Shambhala Tech</b> · AI &amp; Android builder · Maharashtra, India</p>
+      <div class="btns">
+        <a class="btn" href="https://github.com/sabale-pratik" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:pratik@shambhalatech.co.in">Email</a>
+        <a class="btn" href="https://www.instagram.com/opensource.soul/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="scroll-hint">SCROLL TO DRIVE ↓</div>
+  </div>
+</section>
+
+<!-- 02 PROJECTS -->
+<section class="scene" id="projects" data-pan="0.18,0.55" data-fy="0.2">
+  <div class="stage">
+    <div class="world">
+      <img src="ow-projects.jpg" alt="Pratik at a night marina next to a giant glowing billboard">
+      <div class="board glow" data-quad="120,28 453,113 453,299 117,257" data-w="640" data-h="330">
+        <div class="poster-proj">
+          <div class="np">NOW SHOWING <b id="pnum">01/04</b></div>
+          <div class="slides" id="slides">
+            <div class="slide on">
+              <div class="term"><span>&gt;_ Agent</span><code>$ help<br>› websites · AI studio · reels<br>$ hire pratik ▌</code></div>
+              <h3>SHAMBHALA TECH</h3><p>Company site with a live AI agent terminal</p>
+            </div>
+            <div class="slide">
+              <div class="mock"><i></i><i></i><i></i><b>AI</b></div>
+              <h3>AI STUDIO</h3><p>Design a website in one minute, live preview</p>
+            </div>
+            <div class="slide">
+              <pre class="ascii">  .:-=+*#%@
+ :=+*#%@@%#*
+ -+#%@@@@%#+-
+  :=*#%%#*=:</pre>
+              <h3>ASCII PORTRAIT</h3><p>Animated ASCII art from a photo, open source</p>
+            </div>
+            <div class="slide">
+              <div class="reel"><span>▶</span><em>REC ●</em></div>
+              <h3>AI REEL ENGINE</h3><p>Python pipeline: voice, captions, edits, auto-posting</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="shade"></div>
+    <div class="caption" id="pcap">
+      <span class="tag">MISSION 02 · THE HEIST</span>
+      <h2 id="ptitle">Shambhala Tech</h2>
+      <p id="pdesc">My company website. Try the &gt;_ Agent: an AI terminal that answers visitors live.</p>
+      <div class="btns"><a class="btn" id="plink" href="https://shambhalatech.co.in/" target="_blank" rel="noopener">Open project ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 SKILLS -->
+<section class="scene" id="skills" data-pan="0.12,0.88" data-fy="0.3">
+  <div class="stage">
+    <div class="world">
+      <img src="ow-skills.jpg" alt="Pratik walking down a neon-lit city street at night">
+      <span class="neon v pink"   style="left:9.6%;top:1%;width:4.3%;height:24%">PYTHON</span>
+      <span class="neon v cyan"   style="left:24.4%;top:3.5%;width:2.8%;height:26%">REACT</span>
+      <span class="neon h pink"   style="left:5%;top:28.5%;width:12.5%;height:10%;transform:rotate(5deg)">AI AGENTS</span>
+      <span class="neon h cyan"   style="left:21%;top:31.5%;width:8.8%;height:10%;transform:rotate(4deg)">ANDROID</span>
+      <span class="neon v pink"   style="left:62.4%;top:2%;width:1.7%;height:15%">JS</span>
+      <span class="neon v pink"   style="left:65%;top:26%;width:2%;height:17%">NODE</span>
+      <span class="neon v cyan"   style="left:69.2%;top:7%;width:3.2%;height:30%">KOTLIN</span>
+      <span class="neon v orange" style="left:75.6%;top:6%;width:3.4%;height:27%">BLENDER</span>
+      <span class="neon h purple" style="left:81.2%;top:32%;width:7.4%;height:8.5%;transform:rotate(-5deg)">CLAUDE</span>
+    </div>
+    <div class="shade"></div>
+    <div class="caption">
+      <span class="tag">MISSION 03 · NEON DISTRICT</span>
+      <h2>Skills unlocked</h2>
+      <div class="chips">
+        <span>Python</span><span>Kotlin · Android</span><span>React · JS</span><span>Node</span>
+        <span>AI agents · Claude</span><span>Blender · Manim</span><span>Google Flow</span><span>FFmpeg · CapCut</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 CONTACT -->
+<section class="scene" id="contact" data-pan="0.3,0.62" data-fy="0.1">
+  <div class="stage">
+    <div class="world">
+      <img src="ow-contact.jpg" alt="Pratik sitting on his car above a neon city skyline at night">
+    </div>
+    <div class="shade"></div>
+    <div class="sky-title">
+      <span class="tag">FINAL MISSION</span>
+      <h2>LET'S BUILD<br><em>SOMETHING.</em></h2>
+    </div>
+    <div class="caption">
+      <p>Website, AI app or a reel engine for your brand. One message is enough.</p>
+      <div class="btns">
+        <a class="btn hot" href="mailto:pratik@shambhalatech.co.in">pratik@shambhalatech.co.in</a>
+        <a class="btn" href="https://github.com/sabale-pratik" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://shambhalatech.co.in/contact/" target="_blank" rel="noopener">Contact page</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div id="passed"><b>MISSION COMPLETE</b><span>XP +1000 · THANKS FOR PLAYING</span></div>
+
+<footer>© 2026 Pratik Sabale · Shambhala Tech · Original artwork made with Google Flow · Built with Claude</footer>
+
+<script src="main.js?v=1"></script>
+</body>
+</html>
