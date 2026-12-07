@@ -1,5 +1,5 @@
-@font-face{font-family:Anton;src:url(ow-anton.ttf) format("truetype");font-display:swap}
-@font-face{font-family:"Bebas Neue";src:url(ow-bebas.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Anton;src:url(https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm0K0.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Bebas Neue";src:url(https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXooxW4.ttf) format("truetype");font-display:swap}
 :root{
   --sun1:#ffd36b; --sun2:#ff8a3d; --sun3:#ff3d7f; --sun4:#b03cff;
   --cyan:#3ff6ff; --pink:#ff4fd8; --ink:#0b0612;
